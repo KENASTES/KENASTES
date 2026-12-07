@@ -36,7 +36,7 @@ C:\Users\Ken> ./show_skills.sh
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/raspberrypi/raspberrypi-original.svg" height="40" alt="raspberrypi logo"  />
   <img width="12" />
-  <img src="https://github.com/devicons/devicon/blob/v2.17.0/icons/unity/unity-original.svg" height="40" alt="Unity"  />
+  <img src="https://github.com/devicons/devicon/blob/v2.17.0/icons/docker/docker-plain.svg" height="40" alt="Docker"  />
   <img width="12" />
 </div>
 
